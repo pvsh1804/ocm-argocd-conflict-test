@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: monitoring-config
+  namespace: change-test
+data:
+  config.yaml: |
+    retention: 15d
+    managed_by: argocd
