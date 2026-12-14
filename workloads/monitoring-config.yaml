@@ -5,5 +5,5 @@ metadata:
   namespace: change-test
 data:
   config.yaml: |
-    retention: 15d
+    retention: 30d
     managed_by: argocd
