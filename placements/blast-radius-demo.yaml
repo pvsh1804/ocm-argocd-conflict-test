@@ -14,3 +14,4 @@ spec:
               operator: In
               values:
                 - primary
+                - secondary
